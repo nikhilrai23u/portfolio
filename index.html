@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nikhil Rai | SDE Portfolio</title>
+    <meta name="description" content="Nikhil Rai - Software Development Engineer Portfolio showcasing full-stack projects, skills, and achievements.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor-dot" data-cursor-dot></div>
+    <div class="cursor-outline" data-cursor-outline></div>
+
+    <!-- Background Effects -->
+    <div class="bg-glow"></div>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="container">
+            <a href="#" class="logo">Nikhil<span>.</span></a>
+            <div class="nav-links">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#education" class="nav-link">Education</a>
+            </div>
+            <a href="#contact" class="btn btn-primary">Let's Talk</a>
+            <button class="mobile-menu-btn" aria-label="Toggle menu">
+                <i data-lucide="menu"></i>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero section">
+            <div class="container hero-content">
+                <p class="greeting slide-up">Hello, I'm Nikhil Rai</p>
+                <h1 class="hero-title slide-up-delay-1">A Passionate <br><span class="gradient-text type-text">Software Engineer</span></h1>
+                <p class="hero-subtitle slide-up-delay-2">Eager to build scalable backend systems, craft stunning frontend experiences, and solve complex problems at scale.</p>
+                <div class="hero-cta slide-up-delay-3">
+                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="https://github.com/nikhilrai23u" target="_blank" class="social-icon" aria-label="GitHub"><i data-lucide="github"></i></a>
+                    <a href="https://linkedin.com/in/nikhilrai23u/" target="_blank" class="social-icon" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <p>Scroll to explore</p>
+                <i data-lucide="chevron-down" class="bounce"></i>
+            </div>
+        </section>
+
+        <!-- Infinite Skills Ticker -->
+        <div id="skills" class="ticker-wrapper">
+            <div class="ticker-content">
+                <span>C++</span> • <span>JavaScript</span> • <span>React</span> • <span>Node.js</span> • <span>MongoDB</span> • <span>Python</span> • <span>Java</span> • <span>Tailwind</span> • <span>Express</span> • <span>C</span> •
+                <span>C++</span> • <span>JavaScript</span> • <span>React</span> • <span>Node.js</span> • <span>MongoDB</span> • <span>Python</span> • <span>Java</span> • <span>Tailwind</span> • <span>Express</span> • <span>C</span> •
+            </div>
+        </div>
+
+        <!-- About Section -->
+        <section id="about" class="about section container">
+            <div class="section-header fade-in">
+                <h2>About Me</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="about-grid">
+                <div class="about-text glass-card fade-in">
+                    <p>I am an aspiring Software Development Engineer pursuing my B.Tech in CSE at Lovely Professional University. I have a deep passion for building robust full-stack web architectures and beautiful, responsive user interfaces.</p>
+                    <p>My journey in tech is driven by problem-solving and an eagerness to learn modern frameworks. I aim to contribute to fast-paced teams, architect highly scalable platforms, and consistently challenge myself to improve. When I'm not writing code, I'm competing on platforms like LeetCode and GeeksforGeeks.</p>
+                </div>
+                <div class="about-stats grid-cols-2 fade-in">
+                    <div class="stat-card glass-card">
+                        <h3 class="stat-number">#1948</h3>
+                        <p>LeetCode Global Rank</p>
+                    </div>
+                    <div class="stat-card glass-card">
+                        <h3 class="stat-number">#932</h3>
+                        <p>GFG Global Rank</p>
+                    </div>
+                    <div class="stat-card glass-card">
+                        <h3 class="stat-number">3+</h3>
+                        <p>Major Platforms Built</p>
+                    </div>
+                    <div class="stat-card glass-card">
+                        <h3 class="stat-number">5+</h3>
+                        <p>Core Technologies</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects section container">
+            <div class="section-header fade-in">
+                <h2>Featured Projects</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="project-grid">
+                <!-- Project 1 -->
+                <div class="project-card glass-card fade-in">
+                    <div class="project-img-wrapper">
+                        <div class="project-img bg-gradient-1" style="display:flex; align-items:center; justify-content:center;">
+                             <i data-lucide="shopping-bag" style="width: 64px; height: 64px; color: white;"></i>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>FlipEarn</h3>
+                        <p>A digital marketplace enabling users to buy and sell verified social profiles online. Features full admin moderation and real-time updates.</p>
+                        <div class="tech-stack">
+                            <span>React</span>
+                            <span>Node.js</span>
+                            <span>MongoDB</span>
+                            <span>Socket.io</span>
+                            <span>Convex</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="link-btn"><i data-lucide="external-link"></i> Live Demo</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="project-card glass-card fade-in">
+                    <div class="project-img-wrapper">
+                        <div class="project-img bg-gradient-2" style="display:flex; align-items:center; justify-content:center;">
+                             <i data-lucide="shopping-cart" style="width: 64px; height: 64px; color: white;"></i>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>GoCart</h3>
+                        <p>A comprehensive multivendor ecommerce platform handling multiple sellers, customer interactions, and an admin analytics dashboard.</p>
+                        <div class="tech-stack">
+                            <span>React</span>
+                            <span>Express</span>
+                            <span>Tailwind</span>
+                            <span>MongoDB</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="link-btn"><i data-lucide="external-link"></i> Live Demo</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 3 -->
+                <div class="project-card glass-card fade-in">
+                    <div class="project-img-wrapper">
+                        <div class="project-img bg-gradient-3" style="display:flex; align-items:center; justify-content:center;">
+                             <i data-lucide="message-circle" style="width: 64px; height: 64px; color: white;"></i>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>PingUp</h3>
+                        <p>A modern social media platform supporting real-time messaging, stories sharing, post creation, and an integrated native advertising system.</p>
+                        <div class="tech-stack">
+                            <span>React</span>
+                            <span>Socket.io</span>
+                            <span>Node.js</span>
+                            <span>MongoDB</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="link-btn"><i data-lucide="external-link"></i> Live Demo</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education & Achievements Section -->
+        <section id="education" class="section container">
+            <div class="section-header fade-in">
+                <h2>Education & Certifications</h2>
+                <div class="divider"></div>
+            </div>
+            
+            <div class="timeline">
+                <!-- Edu 1 -->
+                <div class="timeline-item slide-up">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-card">
+                        <span class="timeline-date">Aug 2023 - Present</span>
+                        <h3>Lovely Professional University</h3>
+                        <h4>Bachelor of Technology - Computer Science & Engineering</h4>
+                        <p>Current CGPA: 6.3. Focus on algorithms, data structures, and web development archictectures.</p>
+                    </div>
+                </div>
+                
+                <!-- Cert 1 -->
+                <div class="timeline-item slide-up-delay-1">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-card">
+                        <span class="timeline-date">Sep 2025</span>
+                        <h3>The Bits and Bytes of Computer Networking</h3>
+                        <h4>Coursera Certification</h4>
+                        <p>Deep-dive into networking protocols, TCP/IP stack, routing, and switching infrastructure.</p>
+                    </div>
+                </div>
+
+                <!-- Cert 2 -->
+                <div class="timeline-item slide-up-delay-2">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-card">
+                        <span class="timeline-date">Sep 2025</span>
+                        <h3>Intro to Hardware and Operating Systems</h3>
+                        <h4>Coursera Certification</h4>
+                        <p>Comprehensive overview of system hardware operations, OS kernels, and memory management.</p>
+                    </div>
+                </div>
+                
+                <!-- High School -->
+                <div class="timeline-item slide-up-delay-3">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-card">
+                        <span class="timeline-date">April 2019 - March 2022</span>
+                        <h3>Divine Public School</h3>
+                        <h4>Intermediate (12th: 80%) & Matriculation (10th: 84%)</h4>
+                        <p>Completed foundational studies with a strong emphasis on physics, mathematics, and computer applications.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section container">
+            <div class="section-header fade-in">
+                <h2>Get In Touch</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="contact-wrapper glass-card fade-in">
+                <div class="contact-info">
+                    <h3>Let's build something amazing together.</h3>
+                    <p>I'm constantly looking for opportunities to grow and create impactful software. Reach out if you want to connect!</p>
+                    <div class="contact-details">
+                        <a href="mailto:nikhil.rai23u@gmail.com" class="contact-link"><i data-lucide="mail"></i> nikhil.rai23u@gmail.com</a>
+                        <a href="tel:+917905250660" class="contact-link"><i data-lucide="phone"></i> +91-7905250660</a>
+                        <a href="https://linkedin.com/in/nikhilrai23u/" target="_blank" class="contact-link"><i data-lucide="linkedin"></i> LinkedIn Profile</a>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" placeholder="Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" placeholder="Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" rows="5" placeholder="Message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary submit-btn">Send Message <i data-lucide="send"></i></button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; <span id="year"></span> Nikhil Rai. Built with <i data-lucide="heart" class="heart-icon"></i>.</p>
+            <div class="footer-links">
+                <a href="https://github.com/nikhilrai23u" target="_blank"><i data-lucide="github"></i></a>
+                <a href="https://linkedin.com/in/nikhilrai23u/" target="_blank"><i data-lucide="linkedin"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        lucide.createIcons();
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
